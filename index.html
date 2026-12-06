@@ -1,372 +1,302 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sarah Elsayed | Agentic AI & Machine Learning Engineer</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        brand: {
-                            50: '#eef2ff',
-                            100: '#e0e7ff',
-                            500: '#6366f1',
-                            600: '#4f46e5',
-                            700: '#4338ca',
-                            900: '#312e81',
-                        }
-                    }
-                }
-            }
-        }
-    </script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sarah Elsayed | AI, Agentic AI & Machine Learning Engineer</title>
+<meta name="description" content="AI engineer focused on optimization: faster multi-agent pipelines, efficient transformers, metaheuristic tuning, and sample-efficient ML for spectral instruments.">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<script>
+tailwind.config = { theme: { extend: { colors: { brand: { 400:'#818cf8', 500:'#6366f1', 600:'#4f46e5' } } } } }
+</script>
+<style type="text/tailwindcss">
+  .card { @apply bg-slate-900/50 border border-slate-800/80 rounded-2xl p-7 hover:border-brand-500/50 transition-all flex flex-col; }
+  .tag { @apply px-2.5 py-1 text-xs rounded-md bg-slate-800 text-slate-300; }
+  .eyebrow { @apply text-xs font-semibold text-brand-500 uppercase tracking-widest mb-2; }
+  .h3 { @apply text-3xl font-bold text-white; }
+  .stat { @apply text-3xl font-bold text-white mb-1; }
+  .stat-label { @apply text-sm text-slate-400; }
+  .big { @apply text-4xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-brand-500 to-violet-400 mb-3; }
+  .pill { @apply text-xs font-semibold px-3 py-1 rounded-full border w-max mb-4; }
+  .body { @apply text-slate-400 text-sm leading-relaxed mb-5; }
+  .tags { @apply flex flex-wrap gap-2 mt-auto; }
+  .job-title { @apply text-xl font-bold text-white; }
+  .date { @apply text-xs text-slate-400 font-mono bg-slate-900 px-3 py-1 rounded-full border border-slate-800 w-max mt-1 md:mt-0; }
+  .job-list { @apply list-disc list-inside text-sm text-slate-300 space-y-2 leading-relaxed; }
+  .skill-box { @apply bg-slate-900/40 border border-slate-800 p-6 rounded-xl; }
+  .skill-head { @apply flex items-center gap-3 mb-4 text-brand-500 font-bold text-white; }
+</style>
 </head>
 <body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-brand-500 selection:text-white">
 
-    <!-- Navigation -->
-    <nav class="fixed top-0 w-full z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800/80">
-        <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
-            <a href="#" class="text-xl font-bold tracking-tight text-white hover:text-brand-500 transition-colors">
-                SE<span class="text-brand-500">.</span>
-            </a>
-            <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-400">
-                <a href="#about" class="hover:text-white transition-colors">About</a>
-                <a href="#projects" class="hover:text-white transition-colors">Projects</a>
-                <a href="#experience" class="hover:text-white transition-colors">Experience</a>
-                <a href="#skills" class="hover:text-white transition-colors">Skills</a>
-                <a href="#contact" class="hover:text-white transition-colors">Contact</a>
-            </div>
-            <a href="mailto:s-sarah.elsayed@zewailcity.edu.eg" class="bg-brand-600 hover:bg-brand-500 text-white px-4 py-2 rounded-lg text-sm font-medium transition-all shadow-lg shadow-brand-600/20">
-                Get in Touch
-            </a>
+<nav class="fixed top-0 w-full z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800/80">
+  <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+    <a href="#" class="text-xl font-bold tracking-tight text-white">SE<span class="text-brand-500">.</span></a>
+    <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-400">
+      <a href="#about" class="hover:text-white">About</a>
+      <a href="#optimization" class="hover:text-white">Optimization</a>
+      <a href="#projects" class="hover:text-white">Projects</a>
+      <a href="#experience" class="hover:text-white">Experience</a>
+      <a href="#skills" class="hover:text-white">Skills</a>
+      <a href="#contact" class="hover:text-white">Contact</a>
+    </div>
+    <a href="mailto:s-sarah.elsayed@zewailcity.edu.eg" class="bg-brand-600 hover:bg-brand-500 text-white px-4 py-2 rounded-lg text-sm font-medium shadow-lg shadow-brand-600/20">Get in Touch</a>
+  </div>
+</nav>
+
+<section id="about" class="pt-32 pb-20 md:pt-40 md:pb-24 max-w-6xl mx-auto px-6">
+  <div class="max-w-3xl">
+    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-brand-500/30 bg-brand-500/10 text-brand-500 text-xs font-semibold uppercase tracking-wider mb-6">
+      <span class="w-2 h-2 rounded-full bg-brand-500 animate-pulse"></span> Available for AI &amp; ML Roles
+    </div>
+    <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-white mb-6 leading-tight">
+      Hi, I'm Sarah Elsayed.<br>
+      <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-500 to-violet-400">AI &amp; Agentic AI Engineer</span>
+    </h1>
+    <p class="text-lg md:text-xl text-slate-400 mb-8 leading-relaxed">
+      Computer Science graduate (Data Science &amp; AI) specializing in agentic AI, LLMs, and applied machine learning. I make AI systems faster, lighter, and more reliable: parallel multi-agent pipelines, efficient transformers, quantized fine-tuning, and metaheuristic optimization. One year of industry experience, including production ML for spectral-data instruments.
+    </p>
+    <div class="flex flex-wrap gap-4 items-center">
+      <a href="https://github.com/selsayed2003" target="_blank" class="flex items-center gap-2 bg-slate-900 border border-slate-800 hover:border-slate-700 text-slate-200 px-5 py-3 rounded-xl text-sm font-medium"><i class="fab fa-github text-lg"></i> GitHub</a>
+      <a href="mailto:s-sarah.elsayed@zewailcity.edu.eg" class="flex items-center gap-2 bg-slate-900 border border-slate-800 hover:border-slate-700 text-slate-200 px-5 py-3 rounded-xl text-sm font-medium"><i class="fas fa-envelope text-lg text-brand-500"></i> Email Me</a>
+      <span class="text-slate-500 text-sm flex items-center gap-1.5 ml-2"><i class="fas fa-location-dot"></i> Cairo, Egypt</span>
+    </div>
+  </div>
+</section>
+
+<section class="border-y border-slate-900 bg-slate-900/30 py-10">
+  <div class="max-w-6xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8">
+    <div><p class="stat">185 s → 80 s</p><p class="stat-label">Agent evaluation latency (parallel LangGraph)</p></div>
+    <div><p class="stat">+68.8%</p><p class="stat-label">T5-XL throughput (RoPE + Dilated Attention)</p></div>
+    <div><p class="stat">−58.6%</p><p class="stat-label">T5-XL memory use</p></div>
+    <div><p class="stat">9</p><p class="stat-label">Metaheuristic algorithms applied</p></div>
+  </div>
+</section>
+
+<!-- Optimization focus -->
+<section id="optimization" class="py-24 max-w-6xl mx-auto px-6">
+  <div class="mb-14 max-w-2xl">
+    <h2 class="eyebrow">Optimization Work</h2>
+    <h3 class="h3 mb-3">Making models and systems do more with less</h3>
+    <p class="text-slate-400 text-sm">Speed, memory, sample efficiency, and stability, measured across agents, transformers, fine-tuning, and explainability.</p>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+    <div class="card">
+      <span class="pill text-emerald-400 bg-emerald-950/60 border-emerald-800/50">Pipeline latency</span>
+      <p class="big">185 s → 80 s</p>
+      <h4 class="text-lg font-bold text-white mb-2">Parallel multi-agent execution</h4>
+      <p class="body">Cut Spark2Scale's evaluation latency by moving from sequential execution to parallel LangGraph fan-out.</p>
+      <div class="tags"><span class="tag">LangGraph</span><span class="tag">Multi-Agent</span><span class="tag">Parallelism</span></div>
+    </div>
+
+    <div class="card">
+      <span class="pill text-sky-400 bg-sky-950/60 border-sky-800/50">Model efficiency</span>
+      <p class="big">+68.8% / −58.6%</p>
+      <h4 class="text-lg font-bold text-white mb-2">Faster, lighter T5-XL</h4>
+      <p class="body">Optimized T5-XL with RoPE and Dilated Attention, raising throughput by 68.8% while cutting memory by 58.6%.</p>
+      <div class="tags"><span class="tag">T5-XL</span><span class="tag">RoPE</span><span class="tag">Dilated Attention</span></div>
+    </div>
+
+    <div class="card">
+      <span class="pill text-indigo-400 bg-indigo-950/60 border-indigo-800/50">Fine-tuning &amp; serving</span>
+      <p class="big">LoRA · QLoRA</p>
+      <h4 class="text-lg font-bold text-white mb-2">Parameter-efficient LLMs</h4>
+      <p class="body">Fine-tuned Gemma 3n with LoRA for structured JSON output, and Mistral 7B with LoRA/QLoRA and n-bit quantization. Served on Modal (A100, vLLM) and Hugging Face Spaces.</p>
+      <div class="tags"><span class="tag">Gemma 3n</span><span class="tag">Mistral 7B</span><span class="tag">Quantization</span><span class="tag">vLLM</span></div>
+    </div>
+
+    <div class="card">
+      <span class="pill text-violet-400 bg-violet-950/60 border-violet-800/50">Hyperparameter search</span>
+      <p class="big">9 algorithms</p>
+      <h4 class="text-lg font-bold text-white mb-2">Metaheuristic tuning</h4>
+      <p class="body">Built a CNN/Transformer pipeline on a high-dimensional dataset (>7,000 samples). Tuned hyperparameters with 6 metaheuristics (PSO, GWO, ACO), then refined the optimizers' own parameters.</p>
+      <div class="tags"><span class="tag">PSO</span><span class="tag">GWO</span><span class="tag">ACO</span><span class="tag">PyTorch</span></div>
+    </div>
+
+    <div class="card">
+      <span class="pill text-violet-400 bg-violet-950/60 border-violet-800/50">Explainable AI</span>
+      <p class="big">4 metaheuristics</p>
+      <h4 class="text-lg font-bold text-white mb-2">Clearer, more stable explanations</h4>
+      <p class="body">Optimized Permutation-Importance and LIME parameters with 4 metaheuristics to produce clearer, more stable model explanations.</p>
+      <div class="tags"><span class="tag">LIME</span><span class="tag">Permutation Importance</span><span class="tag">XAI</span></div>
+    </div>
+
+    <div class="card">
+      <span class="pill text-amber-400 bg-amber-950/60 border-amber-800/50">Sample efficiency</span>
+      <p class="big">Fewer samples</p>
+      <h4 class="text-lg font-bold text-white mb-2">Faster instrument standardization</h4>
+      <p class="body">At Büchi, built and validated predictive models for ProxiScout Developers (LabStore) that reduce the number of samples needed to standardize instrument configurations.</p>
+      <div class="tags"><span class="tag">NIR Spectroscopy</span><span class="tag">Predictive Models</span><span class="tag">ProxiScout</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="py-24 bg-slate-900/20 border-t border-slate-900">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="mb-14">
+      <h2 class="eyebrow">Portfolio Showcase</h2>
+      <h3 class="h3">Featured Engineering Projects</h3>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+      <div class="card">
+        <div class="flex justify-between items-start">
+          <span class="pill text-emerald-400 bg-emerald-950/60 border-emerald-800/50">Graduation Thesis · Grade A</span>
+          <a href="https://github.com/selsayed2003" target="_blank" aria-label="Source code" class="text-slate-400 hover:text-white"><i class="fas fa-external-link-alt"></i></a>
         </div>
-    </nav>
+        <h4 class="text-xl font-bold text-white mb-3">Spark2Scale: Multi-Agent Startup Analysis &amp; Scaling Platform</h4>
+        <p class="body">A multi-agent platform that automates startup analysis, evaluation, and scaling advice. Includes a Recommendation Agent (rule-based failure-pattern engine plus LLM macroeconomic and peer-benchmark analysis), a real-time Pitch Analyzer Agent (speech-coverage monitoring, AI-generated questions, sentiment and delivery analysis), an Evaluation Agent, and a Chat Summarizer. Data layers: Supabase, Neo4j, and Qdrant. Containerized with Docker and deployed to Azure App Service through GitHub Actions CI/CD. Supervised by Assoc. Prof. Dr. Mohamed Maher Ata.</p>
+        <div class="tags"><span class="tag">LangGraph</span><span class="tag">LLMs</span><span class="tag">Qdrant</span><span class="tag">Neo4j</span><span class="tag">Supabase</span><span class="tag">Docker</span><span class="tag">Azure</span></div>
+      </div>
 
-    <!-- Hero Section -->
-    <section id="about" class="pt-32 pb-20 md:pt-40 md:pb-28 max-w-6xl mx-auto px-6">
-        <div class="max-w-3xl">
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-brand-500/30 bg-brand-500/10 text-brand-500 text-xs font-semibold uppercase tracking-wider mb-6">
-                <span class="w-2 h-2 rounded-full bg-brand-500 animate-pulse"></span>
-                Available for AI & ML Roles
-            </div>
-            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-white mb-6 leading-tight">
-                Hi, I'm Sarah Elsayed.<br>
-                <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-500 to-violet-400">
-                    Agentic AI & ML Engineer
-                </span>
-            </h1>
-            <p class="text-lg md:text-xl text-slate-400 mb-8 leading-relaxed">
-                Computer Science senior at Zewail City specializing in Multi-Agent systems, LLMs, RAG pipelines, and applied Machine Learning for spectral data instrumentation. Experienced across the full stack—from model design and fine-tuning to vector databases and production deployment.
-            </p>
-            
-            <div class="flex flex-wrap gap-4 items-center">
-                <a href="https://github.com/selsayed2003" target="_blank" class="flex items-center gap-2 bg-slate-900 border border-slate-800 hover:border-slate-700 text-slate-200 px-5 py-3 rounded-xl text-sm font-medium transition-all">
-                    <i class="fab font-xl fa-github text-lg"></i> GitHub
-                </a>
-                <a href="mailto:s-sarah.elsayed@zewailcity.edu.eg" class="flex items-center gap-2 bg-slate-900 border border-slate-800 hover:border-slate-700 text-slate-200 px-5 py-3 rounded-xl text-sm font-medium transition-all">
-                    <i class="fas fa-envelope text-lg text-brand-500"></i> Email Me
-                </a>
-                <span class="text-slate-500 text-sm flex items-center gap-1.5 ml-2">
-                    <i class="fas fa-location-dot"></i> Cairo, Egypt
-                </span>
-            </div>
+      <div class="card">
+        <div class="flex justify-between items-start">
+          <span class="pill text-violet-400 bg-violet-950/60 border-violet-800/50">Optimization &amp; Explainable AI</span>
+          <a href="https://github.com/selsayed2003" target="_blank" aria-label="Source code" class="text-slate-400 hover:text-white"><i class="fas fa-external-link-alt"></i></a>
         </div>
-    </section>
+        <h4 class="text-xl font-bold text-white mb-3">Nature-Inspired Optimization for Explainable Deep Learning</h4>
+        <p class="body">CNN/Transformer pipeline on a high-dimensional dataset (>7,000 samples) using 9 metaheuristic algorithms: 6 for hyperparameter tuning (PSO, GWO, ACO), a second pass refining the optimizers' own parameters, and 4 for optimizing Permutation-Importance and LIME parameters for clearer, more stable explanations.</p>
+        <div class="tags"><span class="tag">PyTorch</span><span class="tag">Metaheuristics</span><span class="tag">LIME</span><span class="tag">XAI</span></div>
+      </div>
 
-    <!-- Key Metrics / Overview -->
-    <section class="border-y border-slate-900 bg-slate-900/30 py-10">
-        <div class="max-w-6xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8">
-            <div>
-                <p class="text-3xl font-bold text-white mb-1">1 Year</p>
-                <p class="text-sm text-slate-400">Industry ML Experience</p>
-            </div>
-            <div>
-                <p class="text-3xl font-bold text-white mb-1">Grade A</p>
-                <p class="text-sm text-slate-400">Graduation Thesis (Spark2Scale)</p>
-            </div>
-            <div>
-                <p class="text-3xl font-bold text-white mb-1">3.4 / 4.0</p>
-                <p class="text-sm text-slate-400">CGPA (Zewail City)</p>
-            </div>
-            <div>
-                <p class="text-3xl font-bold text-white mb-1">Multi-Agent</p>
-                <p class="text-sm text-slate-400">RAG & LLM Specialist</p>
-            </div>
+      <div class="card">
+        <div class="flex justify-between items-start">
+          <span class="pill text-indigo-400 bg-indigo-950/60 border-indigo-800/50">NLP &amp; Fine-Tuning</span>
+          <a href="https://github.com/selsayed2003" target="_blank" aria-label="Source code" class="text-slate-400 hover:text-white"><i class="fas fa-external-link-alt"></i></a>
         </div>
-    </section>
+        <h4 class="text-xl font-bold text-white mb-3">LLM Pipeline: Video Transcription, Summarization &amp; Q&amp;A</h4>
+        <p class="body">End-to-end pipeline for YouTube videos: Whisper transcription and web scraping to build a large text corpus. Fine-tuned Mistral 7B with LoRA/QLoRA and n-bit quantization for summarization and question answering.</p>
+        <div class="tags"><span class="tag">Whisper</span><span class="tag">Mistral 7B</span><span class="tag">LoRA / QLoRA</span><span class="tag">Quantization</span></div>
+      </div>
 
-    <!-- Featured Projects -->
-    <section id="projects" class="py-24 max-w-6xl mx-auto px-6">
-        <div class="flex flex-col md:flex-row md:items-end justify-between mb-16">
-            <div>
-                <h2 class="text-xs font-semibold text-brand-500 uppercase tracking-widest mb-2">Portfolio Showcase</h2>
-                <h3 class="text-3xl font-bold text-white">Featured Engineering Projects</h3>
-            </div>
-            <p class="text-slate-400 text-sm mt-2 md:mt-0 max-w-md">
-                Systems built spanning agentic workflows, fine-tuned LLMs, self-learning RAG, explainable AI, and computer vision.
-            </p>
+      <div class="card">
+        <div class="flex justify-between items-start">
+          <span class="pill text-brand-400 bg-brand-500/10 border-brand-500/30">RAG &amp; Retrieval</span>
+          <a href="https://github.com/selsayed2003" target="_blank" aria-label="Source code" class="text-slate-400 hover:text-white"><i class="fas fa-external-link-alt"></i></a>
         </div>
+        <h4 class="text-xl font-bold text-white mb-3">Self-Learning RAG System</h4>
+        <p class="body">RAG pipeline on Qdrant that indexes and queries large academic lecture documents and PDFs, with a Streamlit/FastAPI interface for real-time queries with source attribution. A feedback loop uses user ratings to re-rank or tune retrieval prompts and improve accuracy over time.</p>
+        <div class="tags"><span class="tag">Qdrant</span><span class="tag">FastAPI</span><span class="tag">Streamlit</span><span class="tag">RAG</span></div>
+      </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-            
-            <!-- Project 1: Spark2Scale -->
-            <div class="bg-slate-900/50 border border-slate-800/80 rounded-2xl p-8 hover:border-brand-500/50 transition-all group flex flex-col justify-between">
-                <div>
-                    <div class="flex justify-between items-start mb-4">
-                        <span class="text-xs font-semibold text-emerald-400 bg-emerald-950/60 border border-emerald-800/50 px-3 py-1 rounded-full">Graduation Thesis — Grade A</span>
-                        <a href="https://github.com/selsayed2003" target="_blank" class="text-slate-400 hover:text-white transition-colors"><i class="fas fa-external-link-alt"></i></a>
-                    </div>
-                    <h4 class="text-xl font-bold text-white mb-3 group-hover:text-brand-500 transition-colors">Spark2Scale: Multi-Agent Startup Analysis Platform</h4>
-                    <p class="text-slate-400 text-sm mb-6 leading-relaxed">
-                        Architected an automated multi-agent platform for startup evaluation and scaling recommendations. Combines a deterministic rule-based failure engine with LLM pitch analysis, sentiment evaluation, and real-time speech monitoring. Supervised by Assoc. Prof. Dr. Mohamed Maher Ata.
-                    </p>
-                    <div class="flex flex-wrap gap-2 mb-6">
-                        <span class="px-2.5 py-1 text-xs rounded-md bg-slate-800 text-slate-300">LangGraph</span>
-                        <span class="px-2.5 py-1 text-xs rounded-md bg-slate-800 text-slate-300">LLMs</span>
-                        <span class="px-2.5 py-1 text-xs rounded-md bg-slate-800 text-slate-300">Qdrant</span>
-                        <span class="px-2.5 py-1 text-xs rounded-md bg-slate-800 text-slate-300">Neo4j</span>
-                        <span class="px-2.5 py-1 text-xs rounded-md bg-slate-800 text-slate-300">Supabase</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 2: Self-Learning RAG -->
-            <div class="bg-slate-900/50 border border-slate-800/80 rounded-2xl p-8 hover:border-brand-500/50 transition-all group flex flex-col justify-between">
-                <div>
-                    <div class="flex justify-between items-start mb-4">
-                        <span class="text-xs font-semibold text-brand-500 bg-brand-950/60 border border-brand-800/50 px-3 py-1 rounded-full">RAG & Knowledge Retrieval</span>
-                        <a href="https://github.com/selsayed2003" target="_blank" class="text-slate-400 hover:text-white transition-colors"><i class="fas fa-external-link-alt"></i></a>
-                    </div>
-                    <h4 class="text-xl font-bold text-white mb-3 group-hover:text-brand-500 transition-colors">Self-Learning Feedback-Loop RAG System</h4>
-                    <p class="text-slate-400 text-sm mb-6 leading-relaxed">
-                        High-performance RAG pipeline indexing large-scale academic documents via Qdrant vector database. Integrated a self-learning feedback system capturing real-time user ratings to dynamically re-rank context and refine retrieval prompts over time.
-                    </p>
-                    <div class="flex flex-wrap gap-2 mb-6">
-                        <span class="px-2.5 py-1 text-xs rounded-md bg-slate-800 text-slate-300">Qdrant</span>
-                        <span class="px-2.5 py-1 text-xs rounded-md bg-slate-800 text-slate-300">FastAPI</span>
-                        <span class="px-2.5 py-1 text-xs rounded-md bg-slate-800 text-slate-300">Streamlit</span>
-                        <span class="px-2.5 py-1 text-xs rounded-md bg-slate-800 text-slate-300">RAG</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 3: Metaheuristic XAI -->
-            <div class="bg-slate-900/50 border border-slate-800/80 rounded-2xl p-8 hover:border-brand-500/50 transition-all group flex flex-col justify-between">
-                <div>
-                    <div class="flex justify-between items-start mb-4">
-                        <span class="text-xs font-semibold text-violet-400 bg-violet-950/60 border border-violet-800/50 px-3 py-1 rounded-full">Explainable AI & Optimization</span>
-                        <a href="https://github.com/selsayed2003" target="_blank" class="text-slate-400 hover:text-white transition-colors"><i class="fas fa-external-link-alt"></i></a>
-                    </div>
-                    <h4 class="text-xl font-bold text-white mb-3 group-hover:text-brand-500 transition-colors">Nature-Inspired Optimization for XAI</h4>
-                    <p class="text-slate-400 text-sm mb-6 leading-relaxed">
-                        Optimized CNN/Transformer models across high-dimensional datasets (>7,000 samples) using 9 distinct metaheuristic algorithms (PSO, GWO, ACO). Enhanced interpretability stability by tuning Permutation-Importance and LIME parameters for clinical accuracy.
-                    </p>
-                    <div class="flex flex-wrap gap-2 mb-6">
-                        <span class="px-2.5 py-1 text-xs rounded-md bg-slate-800 text-slate-300">PyTorch</span>
-                        <span class="px-2.5 py-1 text-xs rounded-md bg-slate-800 text-slate-300">Metaheuristics</span>
-                        <span class="px-2.5 py-1 text-xs rounded-md bg-slate-800 text-slate-300">LIME</span>
-                        <span class="px-2.5 py-1 text-xs rounded-md bg-slate-800 text-slate-300">XAI</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 4: LLM Video Pipeline -->
-            <div class="bg-slate-900/50 border border-slate-800/80 rounded-2xl p-8 hover:border-brand-500/50 transition-all group flex flex-col justify-between">
-                <div>
-                    <div class="flex justify-between items-start mb-4">
-                        <span class="text-xs font-semibold text-indigo-400 bg-indigo-950/60 border border-indigo-800/50 px-3 py-1 rounded-full">NLP & Model Compression</span>
-                        <a href="https://github.com/selsayed2003" target="_blank" class="text-slate-400 hover:text-white transition-colors"><i class="fas fa-external-link-alt"></i></a>
-                    </div>
-                    <h4 class="text-xl font-bold text-white mb-3 group-hover:text-brand-500 transition-colors">Mistral 7B Transcription & Q&A Pipeline</h4>
-                    <p class="text-slate-400 text-sm mb-6 leading-relaxed">
-                        End-to-end NLP pipeline for video content extraction using OpenAI Whisper. Fine-tuned Mistral 7B via LoRA/QLoRA and n-bit quantization to enable localized, low-memory video summarization and context-aware Q&A generation.
-                    </p>
-                    <div class="flex flex-wrap gap-2 mb-6">
-                        <span class="px-2.5 py-1 text-xs rounded-md bg-slate-800 text-slate-300">Whisper</span>
-                        <span class="px-2.5 py-1 text-xs rounded-md bg-slate-800 text-slate-300">Mistral 7B</span>
-                        <span class="px-2.5 py-1 text-xs rounded-md bg-slate-800 text-slate-300">LoRA / QLoRA</span>
-                        <span class="px-2.5 py-1 text-xs rounded-md bg-slate-800 text-slate-300">Quantization</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 5: YOLO v12n Tracker -->
-            <div class="bg-slate-900/50 border border-slate-800/80 rounded-2xl p-8 hover:border-brand-500/50 transition-all group flex flex-col justify-between">
-                <div>
-                    <div class="flex justify-between items-start mb-4">
-                        <span class="text-xs font-semibold text-sky-400 bg-sky-950/60 border border-sky-800/50 px-3 py-1 rounded-full">Computer Vision</span>
-                        <a href="https://github.com/selsayed2003" target="_blank" class="text-slate-400 hover:text-white transition-colors"><i class="fas fa-external-link-alt"></i></a>
-                    </div>
-                    <h4 class="text-xl font-bold text-white mb-3 group-hover:text-brand-500 transition-colors">YOLO v12n Custom Object Tracker</h4>
-                    <p class="text-slate-400 text-sm mb-6 leading-relaxed">
-                        Modified YOLO v12n architecture with custom multi-person object tracking algorithms for high-density video environments, focused on real-time inference speed and tracking robustness.
-                    </p>
-                    <div class="flex flex-wrap gap-2 mb-6">
-                        <span class="px-2.5 py-1 text-xs rounded-md bg-slate-800 text-slate-300">YOLO</span>
-                        <span class="px-2.5 py-1 text-xs rounded-md bg-slate-800 text-slate-300">OpenCV</span>
-                        <span class="px-2.5 py-1 text-xs rounded-md bg-slate-800 text-slate-300">Object Tracking</span>
-                        <span class="px-2.5 py-1 text-xs rounded-md bg-slate-800 text-slate-300">PyTorch</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 6: Adam Optimizer Scratch -->
-            <div class="bg-slate-900/50 border border-slate-800/80 rounded-2xl p-8 hover:border-brand-500/50 transition-all group flex flex-col justify-between">
-                <div>
-                    <div class="flex justify-between items-start mb-4">
-                        <span class="text-xs font-semibold text-amber-400 bg-amber-950/60 border border-amber-800/50 px-3 py-1 rounded-full">Core DL Fundamentals</span>
-                        <a href="https://github.com/selsayed2003" target="_blank" class="text-slate-400 hover:text-white transition-colors"><i class="fas fa-external-link-alt"></i></a>
-                    </div>
-                    <h4 class="text-xl font-bold text-white mb-3 group-hover:text-brand-500 transition-colors">Adam Optimizer From Scratch</h4>
-                    <p class="text-slate-400 text-sm mb-6 leading-relaxed">
-                        Built a high-performance implementation of the Adam Optimization algorithm using NumPy exclusively, implementing first and second-moment estimations, bias corrections, and adaptive learning rates directly.
-                    </p>
-                    <div class="flex flex-wrap gap-2 mb-6">
-                        <span class="px-2.5 py-1 text-xs rounded-md bg-slate-800 text-slate-300">NumPy</span>
-                        <span class="px-2.5 py-1 text-xs rounded-md bg-slate-800 text-slate-300">Gradient Descent</span>
-                        <span class="px-2.5 py-1 text-xs rounded-md bg-slate-800 text-slate-300">Optimization</span>
-                    </div>
-                </div>
-            </div>
-
+      <div class="card">
+        <div class="flex justify-between items-start">
+          <span class="pill text-sky-400 bg-sky-950/60 border-sky-800/50">Computer Vision</span>
+          <a href="https://github.com/selsayed2003" target="_blank" aria-label="Source code" class="text-slate-400 hover:text-white"><i class="fas fa-external-link-alt"></i></a>
         </div>
-    </section>
+        <h4 class="text-xl font-bold text-white mb-3">YOLO v12n with Custom Object Tracker</h4>
+        <p class="body">Modified the YOLO v12n architecture and implemented a custom tracker for real-time multi-person tracking in dense scenes.</p>
+        <div class="tags"><span class="tag">YOLO</span><span class="tag">OpenCV</span><span class="tag">Object Tracking</span></div>
+      </div>
 
-    <!-- Work Experience -->
-    <section id="experience" class="py-24 bg-slate-900/20 border-t border-slate-900">
-        <div class="max-w-4xl mx-auto px-6">
-            <h2 class="text-xs font-semibold text-brand-500 uppercase tracking-widest mb-2">Track Record</h2>
-            <h3 class="text-3xl font-bold text-white mb-12">Professional Experience</h3>
-
-            <div class="relative border-l border-slate-800 space-y-12 pl-6 md:pl-8">
-                
-                <!-- Buchi -->
-                <div class="relative group">
-                    <div class="absolute -left-[31px] md:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-900 border-2 border-brand-500 group-hover:scale-125 transition-transform"></div>
-                    <div class="flex flex-col md:flex-row md:items-center justify-between mb-2">
-                        <h4 class="text-xl font-bold text-white">NIR Applications & Machine Learning Graduate Intern</h4>
-                        <span class="text-xs text-brand-400 font-mono bg-brand-950/80 px-3 py-1 rounded-full border border-brand-800/40 w-max mt-1 md:mt-0">May 2026</span>
-                    </div>
-                    <p class="text-sm text-slate-400 font-medium mb-4">Büchi Labortechnik</p>
-                    <ul class="list-disc list-inside text-sm text-slate-300 space-y-2 leading-relaxed">
-                        <li>Supported NIR Online (X-One SE), Proximate, and ProxiScout instrumentation measurements and unit-to-unit (U2U) variability control.</li>
-                        <li>Built and validated predictive models for ProxiScout Developers (LabStore), optimizing sample efficiency needed for instrument standardization.</li>
-                    </ul>
-                </div>
-
-                <!-- SI-WARE -->
-                <div class="relative group">
-                    <div class="absolute -left-[31px] md:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-900 border-2 border-slate-700 group-hover:border-brand-500 group-hover:scale-125 transition-transform"></div>
-                    <div class="flex flex-col md:flex-row md:items-center justify-between mb-2">
-                        <h4 class="text-xl font-bold text-white">Machine Learning Engineering Intern</h4>
-                        <span class="text-xs text-slate-400 font-mono bg-slate-900 px-3 py-1 rounded-full border border-slate-800 w-max mt-1 md:mt-0">July 2025 – Sep 2025</span>
-                    </div>
-                    <p class="text-sm text-slate-400 font-medium mb-4">SI-WARE (On-site)</p>
-                    <ul class="list-disc list-inside text-sm text-slate-300 space-y-2 leading-relaxed">
-                        <li>Engineered ML models for spectral data interpretation, measurably raising analysis accuracy.</li>
-                        <li>Applied advanced ML techniques to spectral data analysis across core internal development projects.</li>
-                    </ul>
-                </div>
-
-                <!-- Tabaani -->
-                <div class="relative group">
-                    <div class="absolute -left-[31px] md:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-900 border-2 border-slate-700 group-hover:border-brand-500 group-hover:scale-125 transition-transform"></div>
-                    <div class="flex flex-col md:flex-row md:items-center justify-between mb-2">
-                        <h4 class="text-xl font-bold text-white">Software Engineering Intern</h4>
-                        <span class="text-xs text-slate-400 font-mono bg-slate-900 px-3 py-1 rounded-full border border-slate-800 w-max mt-1 md:mt-0">Mar 2025 – Apr 2025</span>
-                    </div>
-                    <p class="text-sm text-slate-400 font-medium mb-4">Tabaani (Remote)</p>
-                    <ul class="list-disc list-inside text-sm text-slate-300 space-y-2 leading-relaxed">
-                        <li>Enhanced MERN stack ecosystem website focusing on UX, query optimization, and scalability.</li>
-                    </ul>
-                </div>
-
-            </div>
+      <div class="card">
+        <div class="flex justify-between items-start">
+          <span class="pill text-amber-400 bg-amber-950/60 border-amber-800/50">Deep Learning Fundamentals</span>
+          <a href="https://github.com/selsayed2003" target="_blank" aria-label="Source code" class="text-slate-400 hover:text-white"><i class="fas fa-external-link-alt"></i></a>
         </div>
-    </section>
+        <h4 class="text-xl font-bold text-white mb-3">Adam Optimizer from Scratch</h4>
+        <p class="body">Implemented the Adam optimizer using NumPy only, without high-level libraries such as PyTorch.</p>
+        <div class="tags"><span class="tag">NumPy</span><span class="tag">Optimization</span><span class="tag">Deep Learning</span></div>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <!-- Skills Matrix -->
-    <section id="skills" class="py-24 max-w-6xl mx-auto px-6">
-        <h2 class="text-xs font-semibold text-brand-500 uppercase tracking-widest mb-2">Technical Proficiency</h2>
-        <h3 class="text-3xl font-bold text-white mb-12">Skills & Toolkit</h3>
+<!-- Experience -->
+<section id="experience" class="py-24 border-t border-slate-900">
+  <div class="max-w-4xl mx-auto px-6">
+    <h2 class="eyebrow">Track Record</h2>
+    <h3 class="h3 mb-12">Professional Experience</h3>
+    <div class="relative border-l border-slate-800 space-y-12 pl-6 md:pl-8">
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div class="bg-slate-900/40 border border-slate-800 p-6 rounded-xl">
-                <div class="flex items-center gap-3 mb-4 text-brand-500">
-                    <i class="fas fa-robot text-xl"></i>
-                    <h4 class="font-bold text-white">Agentic AI & LLMs</h4>
-                </div>
-                <div class="flex flex-wrap gap-2 text-xs">
-                    <span class="bg-slate-800 text-slate-300 px-3 py-1 rounded-md">LangGraph</span>
-                    <span class="bg-slate-800 text-slate-300 px-3 py-1 rounded-md">RAG Systems</span>
-                    <span class="bg-slate-800 text-slate-300 px-3 py-1 rounded-md">Qdrant</span>
-                    <span class="bg-slate-800 text-slate-300 px-3 py-1 rounded-md">LoRA / QLoRA</span>
-                    <span class="bg-slate-800 text-slate-300 px-3 py-1 rounded-md">Quantization</span>
-                    <span class="bg-slate-800 text-slate-300 px-3 py-1 rounded-md">Prompt Optimization</span>
-                </div>
-            </div>
-
-            <div class="bg-slate-900/40 border border-slate-800 p-6 rounded-xl">
-                <div class="flex items-center gap-3 mb-4 text-brand-500">
-                    <i class="fas fa-brain text-xl"></i>
-                    <h4 class="font-bold text-white">Deep Learning & CV</h4>
-                </div>
-                <div class="flex flex-wrap gap-2 text-xs">
-                    <span class="bg-slate-800 text-slate-300 px-3 py-1 rounded-md">PyTorch</span>
-                    <span class="bg-slate-800 text-slate-300 px-3 py-1 rounded-md">TensorFlow</span>
-                    <span class="bg-slate-800 text-slate-300 px-3 py-1 rounded-md">Transformers</span>
-                    <span class="bg-slate-800 text-slate-300 px-3 py-1 rounded-md">Hugging Face</span>
-                    <span class="bg-slate-800 text-slate-300 px-3 py-1 rounded-md">YOLO</span>
-                    <span class="bg-slate-800 text-slate-300 px-3 py-1 rounded-md">OpenCV</span>
-                </div>
-            </div>
-
-            <div class="bg-slate-900/40 border border-slate-800 p-6 rounded-xl">
-                <div class="flex items-center gap-3 mb-4 text-brand-500">
-                    <i class="fas fa-code text-xl"></i>
-                    <h4 class="font-bold text-white">Software & Engineering</h4>
-                </div>
-                <div class="flex flex-wrap gap-2 text-xs">
-                    <span class="bg-slate-800 text-slate-300 px-3 py-1 rounded-md">Python</span>
-                    <span class="bg-slate-800 text-slate-300 px-3 py-1 rounded-md">C++</span>
-                    <span class="bg-slate-800 text-slate-300 px-3 py-1 rounded-md">FastAPI / Flask</span>
-                    <span class="bg-slate-800 text-slate-300 px-3 py-1 rounded-md">Docker</span>
-                    <span class="bg-slate-800 text-slate-300 px-3 py-1 rounded-md">Neo4j / SQL</span>
-                    <span class="bg-slate-800 text-slate-300 px-3 py-1 rounded-md">Git / CI/CD</span>
-                </div>
-            </div>
+      <div class="relative">
+        <div class="absolute -left-[31px] md:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-900 border-2 border-brand-500"></div>
+        <div class="flex flex-col md:flex-row md:items-center justify-between mb-2">
+          <h4 class="job-title">NIR Applications &amp; Machine Learning Graduate Intern</h4>
+          <span class="date">Jun 2026 – Present</span>
         </div>
-    </section>
+        <p class="text-sm text-slate-400 font-medium mb-4">Büchi Labortechnik · Cairo, Egypt (Remote)</p>
+        <ul class="job-list">
+          <li>Supported hands-on sample measurement and standardization across NIR Online (X-One SE), Proximate, and ProxiScout instruments.</li>
+          <li>Handled unit-to-unit (U2U) variability control and instrument maintenance.</li>
+          <li>Ran baseline-correction analysis using reference standards and standard samples.</li>
+          <li>Built and validated predictive models for ProxiScout Developers (LabStore), reducing the number of samples needed to standardize instrument configurations.</li>
+        </ul>
+      </div>
 
-    <!-- Education & Footer -->
-    <footer id="contact" class="border-t border-slate-900 bg-slate-950 pt-16 pb-12">
-        <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 mb-16">
-            <div>
-                <h3 class="text-xs font-semibold text-brand-500 uppercase tracking-widest mb-2">Education</h3>
-                <h4 class="text-2xl font-bold text-white mb-2">B.S. in Computer Science (Data Science & AI)</h4>
-                <p class="text-slate-400 mb-1">University of Science and Technology (Zewail City), Egypt</p>
-                <p class="text-sm text-slate-500 mb-4">Sep 2022 – June 2026 | CGPA: 3.4 / 4.0</p>
-            </div>
-            <div>
-                <h3 class="text-xs font-semibold text-brand-500 uppercase tracking-widest mb-2">Connect</h3>
-                <h4 class="text-2xl font-bold text-white mb-4">Let's Build Together</h4>
-                <p class="text-slate-400 text-sm mb-6">
-                    Looking for AI Engineering, Agentic Systems, or ML engineering opportunities.
-                </p>
-                <a href="mailto:s-sarah.elsayed@zewailcity.edu.eg" class="inline-flex items-center gap-2 bg-brand-600 hover:bg-brand-500 text-white font-medium px-6 py-3 rounded-xl transition-all">
-                    Send Email <i class="fas fa-arrow-right text-xs"></i>
-                </a>
-            </div>
+      <div class="relative">
+        <div class="absolute -left-[31px] md:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-900 border-2 border-slate-700"></div>
+        <div class="flex flex-col md:flex-row md:items-center justify-between mb-2">
+          <h4 class="job-title">Machine Learning Engineering Intern</h4>
+          <span class="date">Jul 2025 – Sep 2025</span>
         </div>
-        <div class="max-w-6xl mx-auto px-6 pt-8 border-t border-slate-900 flex justify-between items-center text-xs text-slate-500">
-            <p>© 2026 Sarah Elsayed. All rights reserved.</p>
-            <p>Built with Tailwind CSS</p>
+        <p class="text-sm text-slate-400 font-medium mb-4">SI-WARE · On-site</p>
+        <ul class="job-list">
+          <li>Engineered and validated ML models for complex spectral data interpretation, improving analysis accuracy and efficiency.</li>
+          <li>Applied advanced ML techniques to spectral data analysis, contributing to key objectives across multiple internal development projects.</li>
+        </ul>
+      </div>
+
+      <div class="relative">
+        <div class="absolute -left-[31px] md:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-900 border-2 border-slate-700"></div>
+        <div class="flex flex-col md:flex-row md:items-center justify-between mb-2">
+          <h4 class="job-title">Software Engineering Intern</h4>
+          <span class="date">Mar 2025 – May 2025</span>
         </div>
-    </footer>
+        <p class="text-sm text-slate-400 font-medium mb-4">Tabaani · Remote</p>
+        <ul class="job-list">
+          <li>Enhanced a MERN-stack (MongoDB, Express.js, React, Node.js) website with optimizations for user experience, performance, and scalability.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills -->
+<section id="skills" class="py-24 bg-slate-900/20 border-t border-slate-900">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="eyebrow">Technical Proficiency</h2>
+    <h3 class="h3 mb-12">Skills &amp; Toolkit</h3>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="skill-box"><div class="skill-head"><i class="fas fa-robot text-xl text-brand-500"></i>Agentic AI &amp; LLMs</div>
+        <div class="flex flex-wrap gap-2"><span class="tag">LangGraph</span><span class="tag">Multi-Agent Systems</span><span class="tag">RAG</span><span class="tag">Prompt Design</span><span class="tag">LLM Evaluation</span><span class="tag">LoRA / QLoRA</span><span class="tag">Quantization</span></div></div>
+      <div class="skill-box"><div class="skill-head"><i class="fas fa-brain text-xl text-brand-500"></i>ML &amp; Deep Learning</div>
+        <div class="flex flex-wrap gap-2"><span class="tag">PyTorch</span><span class="tag">TensorFlow</span><span class="tag">Keras</span><span class="tag">Scikit-learn</span><span class="tag">Hugging Face</span><span class="tag">CNN</span><span class="tag">RNN</span><span class="tag">LSTM</span><span class="tag">Transformers</span></div></div>
+      <div class="skill-box"><div class="skill-head"><i class="fas fa-eye text-xl text-brand-500"></i>Computer Vision &amp; NLP</div>
+        <div class="flex flex-wrap gap-2"><span class="tag">OpenCV</span><span class="tag">YOLO</span><span class="tag">Object Tracking</span><span class="tag">Whisper</span><span class="tag">Summarization</span><span class="tag">Question Answering</span></div></div>
+      <div class="skill-box"><div class="skill-head"><i class="fas fa-cloud text-xl text-brand-500"></i>MLOps &amp; Cloud</div>
+        <div class="flex flex-wrap gap-2"><span class="tag">Docker</span><span class="tag">CI/CD</span><span class="tag">MLflow</span><span class="tag">DVC</span><span class="tag">Model Monitoring</span><span class="tag">AWS (ECR)</span><span class="tag">Azure</span><span class="tag">Render</span></div></div>
+      <div class="skill-box"><div class="skill-head"><i class="fas fa-database text-xl text-brand-500"></i>Data &amp; Vector Stores</div>
+        <div class="flex flex-wrap gap-2"><span class="tag">Qdrant</span><span class="tag">Neo4j</span><span class="tag">Supabase</span><span class="tag">MongoDB</span><span class="tag">MySQL</span><span class="tag">SQL</span></div></div>
+      <div class="skill-box"><div class="skill-head"><i class="fas fa-code text-xl text-brand-500"></i>Backend, Data &amp; Languages</div>
+        <div class="flex flex-wrap gap-2"><span class="tag">FastAPI</span><span class="tag">Flask</span><span class="tag">Django</span><span class="tag">Streamlit</span><span class="tag">Git</span><span class="tag">Linux</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">Power BI</span><span class="tag">Tableau</span><span class="tag">Python</span><span class="tag">C++</span><span class="tag">C</span><span class="tag">Java</span><span class="tag">JavaScript</span></div></div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact" class="border-t border-slate-900 bg-slate-950 pt-16 pb-12">
+  <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 mb-16">
+    <div>
+      <h3 class="eyebrow">Education</h3>
+      <h4 class="text-2xl font-bold text-white mb-2">B.Sc. in Computer Science (Data Science &amp; AI)</h4>
+      <p class="text-slate-400 mb-1">University of Science and Technology (Zewail City), Giza, Egypt</p>
+      <p class="text-sm text-slate-500">Sep 2022 – Jun 2026 | CGPA: 3.4 / 4.0</p>
+    </div>
+    <div>
+      <h3 class="eyebrow">Connect</h3>
+      <h4 class="text-2xl font-bold text-white mb-4">Let's Build Together</h4>
+      <p class="text-slate-400 text-sm mb-6">Looking for AI Engineering, Agentic AI, or Machine Learning Engineering opportunities.</p>
+      <a href="mailto:s-sarah.elsayed@zewailcity.edu.eg" class="inline-flex items-center gap-2 bg-brand-600 hover:bg-brand-500 text-white font-medium px-6 py-3 rounded-xl">Send Email <i class="fas fa-arrow-right text-xs"></i></a>
+    </div>
+  </div>
+  <div class="max-w-6xl mx-auto px-6 pt-8 border-t border-slate-900 flex justify-between items-center text-xs text-slate-500">
+    <p>© 2026 Sarah Elsayed. All rights reserved.</p>
+    <p>Built with Tailwind CSS</p>
+  </div>
+</footer>
 
 </body>
 </html>
